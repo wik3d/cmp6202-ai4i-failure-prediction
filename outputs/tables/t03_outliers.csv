@@ -1,0 +1,6 @@
+feature,IQR outliers,failure rate in outliers (%),failure rate elsewhere (%),min,max
+air_temp_k,0,,3.3875,295.3,304.5
+process_temp_k,0,,3.3875,305.7,313.8
+rot_speed_rpm,331,8.761329305135952,3.1555613508932066,1168.0,2886.0
+torque_nm,56,89.28571428571429,2.781973816717019,3.8,76.6
+tool_wear_min,0,,3.3875,0.0,253.0

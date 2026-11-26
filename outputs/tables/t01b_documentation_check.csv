@@ -1,0 +1,8 @@
+documented property,documentation,this file
+Label = 1 whenever any mode is flagged,always,violated in 18 rows
+Random failures (RNF),5,19
+Tool-wear failures (TWF),51,46
+Heat-dissipation failures (HDF),115,115
+Power failures (PWF),95,95
+Overstrain failures (OSF),98,98
+Type split L / M / H (%),50 / 30 / 20,60 / 30 / 10

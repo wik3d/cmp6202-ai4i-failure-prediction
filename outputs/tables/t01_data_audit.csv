@@ -1,0 +1,11 @@
+,value
+rows,10000
+columns,14
+missing values (cells),0
+duplicate rows,0
+duplicate rows ignoring IDs,0
+unique product IDs,10000
+failures (target = 1),339
+failure rate (%),3.39
+failures with no recorded mode,9
+RNF events not labelled as failure,18
